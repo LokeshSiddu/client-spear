@@ -1,0 +1,419 @@
+.sales-page {
+  width: 100%;
+  color: #172033;
+  font-family: inherit;
+}
+
+.sales-page * {
+  box-sizing: border-box;
+}
+
+.sales-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.sales-heading h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 7px;
+  color: #172033;
+}
+
+.sales-heading p {
+  color: #64748b;
+  margin: 0;
+  font-size: 14px;
+}
+
+.sales-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sales-primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.sales-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.sales-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.sales-stat-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.sales-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.sales-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.sales-icon.purple {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.sales-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.sales-icon.orange {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.sales-stat-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.sales-stat-card h2 {
+  font-size: clamp(18px, 2vw, 26px);
+  color: #0f172a;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sales-table-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.sales-toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.sales-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #64748b;
+  flex: 1;
+  min-width: 180px;
+}
+
+.sales-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #172033;
+  font-size: 14px;
+}
+
+.sales-toolbar select {
+  padding: 11px 14px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  outline: none;
+}
+
+.sales-table-scroll {
+  overflow-x: auto;
+}
+
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sales-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.sales-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #edf2f7;
+  font-size: 13px;
+  color: #334155;
+}
+
+.sales-table tr:hover td {
+  background: #f8fafc;
+}
+
+.sales-table td small {
+  display: block;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+.sales-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sales-status.paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.sales-status.partial {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.sales-status.pending {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.sales-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.sales-actions button {
+  border: none;
+  padding: 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.sales-edit {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.sales-delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.sales-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.sales-modal {
+  background: white;
+  width: 100%;
+  max-width: 720px;
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.sales-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.sales-modal-header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 23px;
+}
+
+.sales-modal-header button {
+  background: #f1f5f9;
+  border: none;
+  border-radius: 8px;
+  padding: 7px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.sales-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.sales-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.sales-form-grid input,
+.sales-form-grid select,
+.sales-form-grid textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  background: white;
+  color: #172033;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.sales-form-grid input:focus,
+.sales-form-grid select:focus,
+.sales-form-grid textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.sales-notes {
+  grid-column: 1 / -1;
+}
+
+.sales-calculation {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 22px;
+}
+
+.sales-calculation h3 {
+  margin: 0 0 16px;
+  color: #172033;
+}
+
+.sales-calculation > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  font-size: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sales-calculation > div:last-child {
+  border-bottom: none;
+}
+
+.sales-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.sales-cancel {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  padding: 11px 20px;
+  cursor: pointer;
+}
+
+.sales-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.sales-success {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+@media (max-width: 1200px) {
+  .sales-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .sales-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sales-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .sales-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sales-modal {
+    padding: 18px;
+  }
+
+  .sales-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

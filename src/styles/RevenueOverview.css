@@ -1,0 +1,273 @@
+.revenue-overview {
+  width: 100%;
+  margin-top: 28px;
+  color: #172033;
+}
+
+.revenue-overview * {
+  box-sizing: border-box;
+}
+
+.revenue-heading {
+  margin-bottom: 22px;
+}
+
+.revenue-heading h2 {
+  font-size: 25px;
+  margin: 0 0 8px;
+  color: #172033;
+}
+
+.revenue-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.revenue-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.revenue-stat-card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.revenue-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.revenue-icon.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.revenue-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.revenue-icon.orange {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.revenue-icon.purple {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.revenue-stat-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.revenue-stat-card h2 {
+  color: #0f172a;
+  font-size: clamp(18px, 2vw, 26px);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.revenue-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.revenue-highlight {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.revenue-highlight span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.revenue-highlight h2 {
+  font-size: 23px;
+  margin: 10px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.revenue-highlight small {
+  display: block;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.revenue-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.revenue-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  padding: 23px;
+  min-width: 0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.revenue-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #2563eb;
+}
+
+.revenue-card-heading h3 {
+  font-size: 18px;
+  color: #172033;
+  margin: 0;
+}
+
+.revenue-card-heading select {
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  padding: 8px 12px;
+}
+
+.revenue-card > p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 9px 0 22px;
+}
+
+.revenue-legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  padding: 10px 0;
+  color: #334155;
+}
+
+.revenue-legend strong {
+  margin-left: auto;
+}
+
+.revenue-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.revenue-customers {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.revenue-customer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.revenue-customer:last-child {
+  border-bottom: none;
+}
+
+.revenue-rank {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.revenue-customer-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.revenue-customer-info strong {
+  font-size: 14px;
+}
+
+.revenue-progress {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.revenue-progress > div {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+}
+
+.revenue-empty {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.revenue-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+@media (max-width: 1200px) {
+  .revenue-stats,
+  .revenue-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .revenue-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .revenue-stats,
+  .revenue-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .revenue-card {
+    padding: 16px;
+  }
+}
